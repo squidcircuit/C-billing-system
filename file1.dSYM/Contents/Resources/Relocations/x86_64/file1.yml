@@ -1,0 +1,15 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/Users/steven/Desktop/c_folder/billing system/file1'
+relocations:
+  - { offsetInCU: 0x26, offset: 0x26, size: 0x8, addend: 0x0, symName: _assigner, symObjAddr: 0x0, symBinAddr: 0x1000007F0, symSize: 0xB0 }
+  - { offsetInCU: 0x59, offset: 0x59, size: 0x8, addend: 0x0, symName: _n, symBinAddr: 0x100003000, symSize: 0x0 }
+  - { offsetInCU: 0x75, offset: 0x75, size: 0x8, addend: 0x0, symName: _s1, symBinAddr: 0x100003004, symSize: 0x0 }
+  - { offsetInCU: 0x126, offset: 0x126, size: 0x8, addend: 0x0, symName: _assigner, symObjAddr: 0x0, symBinAddr: 0x1000007F0, symSize: 0xB0 }
+  - { offsetInCU: 0x13B, offset: 0x13B, size: 0x8, addend: 0x0, symName: _choice, symObjAddr: 0xB0, symBinAddr: 0x1000008A0, symSize: 0xC0 }
+  - { offsetInCU: 0x163, offset: 0x163, size: 0x8, addend: 0x0, symName: _adder, symObjAddr: 0x170, symBinAddr: 0x100000960, symSize: 0x7C0 }
+  - { offsetInCU: 0x195, offset: 0x195, size: 0x8, addend: 0x0, symName: _view, symObjAddr: 0x930, symBinAddr: 0x100001120, symSize: 0x2D0 }
+  - { offsetInCU: 0x1D5, offset: 0x1D5, size: 0x8, addend: 0x0, symName: _remover, symObjAddr: 0xC00, symBinAddr: 0x1000013F0, symSize: 0x460 }
+  - { offsetInCU: 0x23F, offset: 0x23F, size: 0x8, addend: 0x0, symName: _payment, symObjAddr: 0x1060, symBinAddr: 0x100001850, symSize: 0xB0 }
+  - { offsetInCU: 0x2BB, offset: 0x2BB, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x1110, symBinAddr: 0x100001900, symSize: 0x2DE }
+...
